@@ -1,0 +1,27 @@
+/target
+.cargo
+
+# Python virtual environment and cache
+GAP/.venv/
+GAP/__pycache__/
+GAP/*.pyc
+GAP/*.pyo
+GAP/*.pyd
+GAP/.pytest_cache/
+GAP/dist/
+GAP/build/
+GAP/*.egg-info/
+
+# Claude AI configuration
+.claude/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
